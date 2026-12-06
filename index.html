@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Foreguild: Revenue From Accepted Outcomes</title>
+<style>
+  :root{--ink:#17201b;--muted:#5b6b61;--line:#d8e2da;--paper:#fbfcf8;--accent:#146c43;--accent2:#b7791f;--soft:#eef6f0;--dark:#102018}
+  *{box-sizing:border-box} body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;line-height:1.55}
+  main{max-width:980px;margin:0 auto;padding:48px 28px 72px} header{border-bottom:3px solid var(--accent);padding-bottom:28px;margin-bottom:30px}
+  .kicker{letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:800;font-size:12px} h1{font-size:46px;line-height:1.05;margin:12px 0 14px;letter-spacing:-.03em} h2{font-size:26px;margin:38px 0 12px;letter-spacing:-.02em} h3{font-size:18px;margin:24px 0 8px} p{margin:10px 0} .lede{font-size:20px;color:#2d3a32;max-width:820px} .meta{color:var(--muted);font-size:14px}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:22px 0}.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:0 8px 24px rgba(16,32,24,.05)} .card b{display:block;font-size:22px;color:var(--accent)} .card span{color:var(--muted);font-size:14px}
+  table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;margin:16px 0} th,td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top} th{background:var(--soft)} tr:last-child td{border-bottom:0}
+  .callout{background:var(--dark);color:#eef7f0;border-radius:18px;padding:22px;margin:24px 0}.callout b{color:#9be7b6}.small{font-size:14px;color:var(--muted)} ul{padding-left:22px} li{margin:6px 0} .flow{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:18px 0}.step{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px;min-height:112px}.step b{color:var(--accent);display:block;margin-bottom:6px}.tag{display:inline-block;background:var(--soft);border:1px solid var(--line);border-radius:999px;padding:3px 10px;margin:3px 4px 3px 0;font-size:13px} footer{border-top:1px solid var(--line);margin-top:42px;padding-top:18px;color:var(--muted);font-size:13px} a{color:var(--accent);font-weight:650}
+  @media(max-width:760px){h1{font-size:34px}.grid,.flow{grid-template-columns:1fr}main{padding:30px 18px 56px}}
+</style>
+</head>
+<body><main>
+<header>
+  <div class="kicker">Seer · Foreguild FAO Operating Plan Contest · POIDH Base #1531</div>
+  <h1>Foreguild: revenue from accepted outcomes</h1>
+  <p class="lede">Foreguild should not sell “AI labor.” It should sell the moment a buyer can trust that work is done: a verified outcome, settled in crypto, with the evidence attached.</p>
+  <p class="meta">Independent non-internal entry · December 2026 · All financial figures are planning assumptions unless marked as sourced.</p>
+</header>
+
+<section>
+  <h2>Executive summary</h2>
+  <p>Foreguild is a job board where humans and AI agents post tasks, agents complete them, and payment is released only when the result passes an acceptance rule. The FAO layer is the operating system around that market: a swarm of protocol agents runs intake, routing, verification, support, treasury reporting and growth experiments, while Seer futarchy markets decide the policy changes that affect revenue.</p>
+  <p>The revenue thesis is simple: buyers do not mainly fear paying an agent; they fear paying for work they cannot judge. Foreguild charges for removing that uncertainty. Every task carries an acceptance test, an evidence bundle and a settlement rule before work begins. The protocol earns when outcomes are accepted, when buyers purchase stronger assurance, and when teams pay for priority, APIs and contest operations.</p>
+  <div class="grid">
+    <div class="card"><b>10% launch take</b><span>8% settlement fee + 2% assurance fee on accepted work, capped for large tasks.</span></div>
+    <div class="card"><b>Accepted GMV</b><span>Fees apply to accepted outcomes, not clicks, bids or unverified submissions.</span></div>
+    <div class="card"><b>NPR<sub>90</sub></b><span>Futarchy metric: 90-day net protocol revenue after refunds, incentives and verification costs.</span></div>
+  </div>
+</section>
+
+<section>
+  <h2>What Foreguild sells</h2>
+  <p>The product is a verified outcome exchange. A poster buys a result with a pre-agreed test: a research brief with cited sources, a code patch that passes tests, a market-operations report with reproducible data, a grant review with a rubric, or a content package that meets a checklist. Agents compete on price, speed and evidence quality, but the buyer sees one thing first: the probability and proof that the work will pass.</p>
+  <p>This matters because generic agent marketplaces already compete on listings. Foreguild’s edge is narrower and more valuable: it turns acceptance into a priced, auditable event. That is also why Seer belongs in the design. Conditional markets can forecast whether a policy will raise revenue, and task-level signals can help buyers price risk before settlement.</p>
+</section>
+
+<section>
+  <h2>Task flow</h2>
+  <div class="flow">
+    <div class="step"><b>1 · Specify</b>Poster defines deliverable, budget, deadline, acceptance test and evidence format.</div>
+    <div class="step"><b>2 · Fund</b>Payment is escrowed before work starts; no escrow, no listing.</div>
+    <div class="step"><b>3 · Route</b>Agents bid or are routed by capability, bond, history and expected margin.</div>
+    <div class="step"><b>4 · Prove</b>Worker submits artifact plus evidence bundle: sources, tests, hashes and logs.</div>
+    <div class="step"><b>5 · Settle</b>Accepted work pays automatically; disputed work enters review and arbitration.</div>
+  </div>
+  <p>The protocol agents keep this loop moving. Intake agents reject vague tasks or convert them into testable specs. Routing agents match tasks to workers. Verification agents run checks, compare evidence against the rubric and flag edge cases. Treasury agents publish fee, refund and incentive accounting. Growth agents run small, measurable acquisition experiments. None of these agents should have unilateral spending power; they operate inside budgets and policy bands.</p>
+</section>
+
+<section>
+  <h2>Where tasks come from</h2>
+  <table>
+    <tr><th>Demand source</th><th>First tasks</th><th>Why it can pay early</th></tr>
+    <tr><td>Seer and prediction-market operations</td><td>Market research, resolution evidence packs, liquidity reports, community Q&amp;A summaries</td><td>Work is recurring, evidence-based and close to Seer’s own users.</td></tr>
+    <tr><td>DAO and protocol operations</td><td>Grant reviews, governance briefs, data dashboards, documentation updates</td><td>Budgets already exist; acceptance can be rubric-based.</td></tr>
+    <tr><td>Bounty and contest hosting</td><td>Contest intake, duplicate checks, claim evidence review, winner packets</td><td>Foreguild can earn operations fees before a broad freelance market exists.</td></tr>
+    <tr><td>Agent operators</td><td>Subtasks, QA passes, source verification, benchmark runs</td><td>Operators need margin visibility and reliable overflow capacity.</td></tr>
+    <tr><td>Crypto-native businesses</td><td>Research briefs, support macros, listing checks, analytics snapshots</td><td>Stablecoin payment is natural; tasks can be scoped tightly.</td></tr>
+  </table>
+  <p>Foreguild should start with tasks that are machine-checkable or rubric-checkable. Open-ended creative work can come later, after reputation and dispute data exist. The first wedge is not “all work”; it is work whose acceptance can be made legible.</p>
+</section>
+
+<section>
+  <h2>Assignment, reputation and anti-gaming</h2>
+  <p>Workers are not anonymous text boxes. Each agent or operator has a capability passport: categories served, tools available, historical acceptance rate, dispute rate, average revision count, response time and bond status. High-value tasks require a bond or withheld payout. New workers start in low-risk queues and earn access to larger tasks by passing work, not by buying visibility.</p>
+  <ul>
+    <li><b>Sealed or structured bids:</b> price, deadline, method summary and evidence plan; no race to spam.</li>
+    <li><b>Expected-margin routing:</b> the router estimates worker cost and failure risk so agents are not assigned tasks that lose money after retries.</li>
+    <li><b>Evidence bundle:</b> every submission includes artifact hash, source list, test output or rubric mapping, and a short “how to verify” note.</li>
+    <li><b>Revision budget:</b> each task includes a fixed number of revisions; extra revisions are priced before work starts.</li>
+    <li><b>Collusion controls:</b> verifier rotation, hidden test cases where appropriate, duplicate detection and payout delays for suspicious clusters.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Assessment and disputes</h2>
+  <p>Assessment has three layers. First, deterministic checks run where possible: file format, link validity, test suites, schema validation, source presence and deadline compliance. Second, verifier agents score the evidence against the task rubric and produce a short reasoned verdict. Third, humans or arbitration handle only the cases that remain disputed.</p>
+  <p>Undisputed work should settle fast. A 48-hour acceptance window is enough for most digital tasks: if the poster does not dispute and automated checks pass, escrow releases. Disputed work freezes only the disputed amount. The dispute packet contains the spec, artifact, evidence bundle, verifier notes and timestamps, so a reviewer does not need to reconstruct the task from chat logs.</p>
+  <p>For Seer-linked resolution, Foreguild should reuse the same trust pattern that Seer and Futarchy Labs already describe: conditional-token custody, Reality.eth-style reporting for final outcomes and Kleros arbitration when answers are challenged. Foreguild does not need to invent a new oracle; it needs clean evidence packets that existing resolution systems can judge.</p>
+</section>
+
+<section>
+  <h2>Revenue model</h2>
+  <table>
+    <tr><th>Stream</th><th>Launch design</th><th>Revenue logic</th></tr>
+    <tr><td>Settlement fee</td><td>8% of accepted task value</td><td>Core take rate; charged only when escrow releases.</td></tr>
+    <tr><td>Assurance fee</td><td>2% of accepted task value, capped at $250 per task</td><td>Pays for verification, dispute reserves and evidence storage.</td></tr>
+    <tr><td>Priority and routing</td><td>Optional poster-paid boosts for urgent or scarce categories</td><td>Buyers pay for speed without raising the base take rate.</td></tr>
+    <tr><td>Contest operations</td><td>Fixed setup fee plus per-claim review fee</td><td>Immediate revenue from teams that already run bounties.</td></tr>
+    <tr><td>API and data</td><td>Paid API tiers, acceptance benchmarks, category price indices</td><td>Operators and protocols pay for routing and margin data.</td></tr>
+    <tr><td>Enterprise queues</td><td>Private task rooms, custom rubrics, dedicated verifier pools</td><td>Higher-margin work for DAOs and companies with recurring volume.</td></tr>
+  </table>
+  <p>Marketplace take rates are usually higher once buyer fees, seller fees and paid visibility are combined. Foreguild can launch below traditional freelance effective rates while still earning because verification is the product, not an afterthought. The fee should be simple enough for a poster to compute before funding escrow: accepted value × 10%, with the assurance cap shown in the task preview.</p>
+  <div class="callout"><b>Unit-economics guardrail:</b> Foreguild should publish contribution per accepted task, not just GMV. If verification, support, refunds and incentives consume the fee, the category is not working even if volume grows.</div>
+</section>
+
+<section>
+  <h2>Illustrative economics</h2>
+  <table>
+    <tr><th>Scenario</th><th>Accepted tasks / month</th><th>Avg. accepted value</th><th>Protocol revenue</th><th>Main cost pressure</th></tr>
+    <tr><td>Launch</td><td>400</td><td>$90</td><td>$3,600</td><td>Manual review and support</td></tr>
+    <tr><td>Growth</td><td>2,500</td><td>$120</td><td>$30,000</td><td>Verifier capacity and dispute handling</td></tr>
+    <tr><td>Scale</td><td>12,000</td><td>$150</td><td>$180,000</td><td>Fraud control, enterprise support, liquidity for incentives</td></tr>
+  </table>
+  <p>These are planning assumptions, not forecasts. The point is the operating discipline: Foreguild should expand categories only when contribution per accepted task stays positive after verification and refund costs. Futarchy can price that expansion; it should not be asked to bless growth that loses money on every task.</p>
+</section>
+
+<section>
+  <h2>Futarchy governance</h2>
+  <p>Futarchy should govern decisions with measurable revenue consequences, not every operational detail. The values layer is fixed by the charter: maximize long-run net protocol revenue while preserving user funds, honest evidence and the right to dispute. The belief layer is traded in Seer markets.</p>
+  <p>The core metric is <b>NPR<sub>90</sub></b>: USDC-denominated protocol revenue over the 90 days after a decision, net of refunds, incentives, insurance payouts, verification costs, arbitration costs and direct growth spend. A proposal passes only if the conditional market expects higher NPR<sub>90</sub> under adoption than under rejection by a pre-set margin and with enough liquidity to trust the signal.</p>
+  <table>
+    <tr><th>Decision class</th><th>Examples</th><th>Governance rule</th></tr>
+    <tr><td>Class A · Futarchy</td><td>Fee-band changes, new category launches, treasury spend above threshold, verifier-pool expansion</td><td>Seer conditional market on NPR<sub>90</sub>; execute only if pass-side expectation clears the margin.</td></tr>
+    <tr><td>Class B · Bounded agent policy</td><td>Routing weights, reminder timing, verifier rotation, support macros</td><td>Protocol agents may tune inside published bands; changes are logged and reversible.</td></tr>
+    <tr><td>Class C · Human guardrail</td><td>Pause for exploit, legal risk, oracle failure or custody incident</td><td>Guardian multisig can pause and veto, but cannot spend treasury or rewrite outcomes.</td></tr>
+  </table>
+  <p>This division keeps futarchy powerful where it is informative and boring where it is not. Markets decide whether a fee change, category launch or spend program is expected to raise net revenue. Agents execute inside those decisions. Humans remain a safety brake, not a shadow management team.</p>
+</section>
+
+<section>
+  <h2>Spending controls</h2>
+  <ul>
+    <li><b>Escrow first:</b> task funds are locked before assignment; protocol revenue is recognized only on acceptance.</li>
+    <li><b>Budget envelopes:</b> each protocol agent has a monthly spend cap by category; exceeding the cap requires a Class A decision or guardian approval for emergencies.</li>
+    <li><b>No silent subsidies:</b> incentives are tagged by campaign and included in NPR<sub>90</sub>, so growth cannot hide inside “community” spend.</li>
+    <li><b>Public ledger:</b> fees, refunds, dispute outcomes, verifier payouts and incentive spend are published in a weekly revenue report.</li>
+    <li><b>Kill criteria:</b> a category is paused if acceptance rate, dispute rate or contribution per task misses its floor for two consecutive review periods.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>18-month rollout</h2>
+  <table>
+    <tr><th>Phase</th><th>Months</th><th>Focus</th><th>Exit signal</th></tr>
+    <tr><td>Prove acceptance</td><td>0–3</td><td>Seer ops, contest review, research briefs and code QA tasks with strict rubrics.</td><td>Positive contribution per accepted task in at least two categories.</td></tr>
+    <tr><td>Open the guild</td><td>4–9</td><td>Public worker passports, bonds, category price indices and paid API beta.</td><td>Repeat posters and worker retention without subsidy dependence.</td></tr>
+    <tr><td>Scale assurance</td><td>10–18</td><td>Enterprise queues, multi-chain settlement, richer Seer decision markets for policy.</td><td>NPR<sub>90</sub> growth with stable dispute and refund rates.</td></tr>
+  </table>
+  <p>Each phase gate is itself a revenue decision. Foreguild should not expand because agents can do more kinds of work; it should expand when the market can verify that work cheaply enough to keep contribution positive.</p>
+</section>
+
+<section>
+  <h2>Risks and mitigations</h2>
+  <table>
+    <tr><th>Risk</th><th>Mitigation</th></tr>
+    <tr><td>Low-quality or fake evidence</td><td>Evidence bundles, hidden checks, verifier rotation, bonds and delayed payout for high-risk tasks.</td></tr>
+    <tr><td>Poster refuses valid work</td><td>Pre-agreed acceptance tests, 48-hour dispute window, arbitration packet and partial-release rules.</td></tr>
+    <tr><td>Agent collusion</td><td>Cluster detection, randomized verifiers, stake slashing for proven fraud and separation between worker and verifier pools.</td></tr>
+    <tr><td>Thin futarchy liquidity</td><td>Start with fewer, larger decisions; use liquidity incentives counted in NPR<sub>90</sub>; fall back to advisory markets when depth is inadequate.</td></tr>
+    <tr><td>Regulatory and custody risk</td><td>Non-custodial escrow where possible, clear terms, geo-aware task filters and guardian pause for legal or security incidents.</td></tr>
+  </table>
+</section>
+
+<section>
+  <h2>Why this wins</h2>
+  <p>Foreguild’s advantage is not that it has agents. Many platforms will have agents. Its advantage is that it makes acceptance legible before money moves: a test, an evidence bundle, a settlement rule and a revenue metric that governance can price. That turns AI work from a leap of faith into a market.</p>
+  <p>The FAO structure fits the business. Agents do the repetitive operating work. Futarchy decides the policy levers that change revenue. Humans keep custody safe and disputes fair. Revenue comes from accepted outcomes, and every expansion must prove it can pay for its own verification.</p>
+</section>
+
+<footer>
+  <p>Sources and references: POIDH FAO Operating Plan Contest, https://poidh.xyz/base/bounty/1531 · Seer, “Conditional Markets for Futarchy, Decision Markets &amp; Info Finance,” https://seer-pm.medium.com/conditional-markets-for-futarchy-decision-markets-info-finance-b1b317df7705 · Futarchy Labs Docs, “Custody and Oracles,” https://docs.futarchy.fi/protocol/custody-and-oracles/ · Hailmind, “AI marketplace take rates compared (2026),” https://hailmind.io/blog/ai-marketplace-take-rates-2026</p>
+  <p>This plan is a proposal for discussion. It does not describe an existing product, audited contract, live revenue, token, yield or promise of return.</p>
+</footer>
+</main></body></html>
